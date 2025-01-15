@@ -8,7 +8,7 @@ Bienvenidos a mi perfil de GitHub. Soy un desarrollador con formación técnica 
   - **Grado Superior en Desarrollo de Aplicaciones Web (DAW)**.
   - **Grado Medio en Sistemas Microinformáticos y Redes**.
   - **Grado Medio en Gestión Administrativa**.
-  - Actualmente, estudiando el **Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)**.
+  - Actualmente estoy estudiando el **Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)**.
   
 - 🌱 Siempre estoy aprendiendo y mejorando mis habilidades en tecnologías como **Flutter**, **Kotlin**, y **Java**.
 - 💬 Pregúntame sobre cualquier tema relacionado con **HTML5**, **CSS3**, **JavaScript**, **PHP**, **Laravel**, **jQuery**, **Ajax**, **MySQL**, y más.
