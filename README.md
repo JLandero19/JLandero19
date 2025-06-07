@@ -16,16 +16,16 @@ Bienvenidos a mi perfil de GitHub. Soy un desarrollador con formación técnica 
 
 ## 🛠️ Tecnologías y Herramientas
 
-Soy un entusiasta del desarrollo web y móvil, y manejo las siguientes tecnologías:
+Soy un entusiasta del desarrollo de software, y manejo las siguientes tecnologías:
 
 - **Tecnologías:**
-  - HTML5, CSS3, JavaScript, PHP, Java, Kotlin
+  - HTML5, CSS3, JavaScript, PHP, Java, Kotlin, Python
 - **Frameworks y librerías:**
-  - Bootstrap, Laravel, jQuery, Ajax, Flutter
+  - Bootstrap, Laravel, jQuery, Ajax, Flutter, Node, React
 - **Bases de datos:**
-  - MySQL
+  - MySQL, MongoDB
 - **Otros:**
-  - JSON, WordPress
+  - JSON, WordPress, Unity, Godot
 
 ## 📁 Proyectos
 
