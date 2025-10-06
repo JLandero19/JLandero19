@@ -30,7 +30,7 @@ Soy un entusiasta del desarrollo de software, y manejo las siguientes tecnologí
 
 ## 📁 Proyectos
 
-Aquí te dejo algunos de los proyectos en los que estoy trabajando o que he desarrollado:
+Aquí te dejo algunos de los proyectos en los que estuve trabajando o que he desarrollado:
 
 - **[Protectora de Animales](https://github.com/JLandero19/Protectora-de-Animales):** Un proyecto de gestión de protectoras de animales donde se pueden gestionar adopciones, animales disponibles, y más.
 - **[OtakuVerse](https://github.com/JLandero19/OtakuVerse):** Una plataforma para fanáticos del anime que permite acceder a contenido, foros y recursos relacionados con el mundo Otaku.
